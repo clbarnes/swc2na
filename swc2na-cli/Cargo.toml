@@ -1,0 +1,25 @@
+[package]
+name = "swc2na-cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+arrow = { version = "57.2.0", default-features = false, features = [
+    "ipc",
+    "ipc_compression",
+] }
+clap = { version = "4.5.56", features = ["derive"] }
+env_logger = "0.11.8"
+log = "0.4.29"
+parquet = "57.2.0"
+swc2na = { path = "../swc2na", version = "^0.1.0" }
+uuid = { version = "1.20.0", features = ["v4"] }
+
+[[bin]]
+name = "swc2na"
+path = "src/main.rs"
+
+# [[bin]]
+# name = "na2swc"
+# path = "src/na2swc.rs"

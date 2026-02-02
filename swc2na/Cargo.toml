@@ -1,0 +1,11 @@
+[package]
+name = "swc2na"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+arrow = { version = "57.2.0", default-features = false }
+log = "0.4.29"
+swc-neuron = "0.5.3"
+thiserror = "2.0.18"
+typed-arrow = "0.6.0"

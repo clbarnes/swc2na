@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["swc2na", "swc2na-cli"]
